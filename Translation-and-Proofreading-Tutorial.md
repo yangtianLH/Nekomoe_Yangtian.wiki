@@ -54,5 +54,13 @@
 - 版权英字是重要的参考
 
 一般番剧都会有版权英字，虽然英语的表达逻辑与中文日文有一定区别，但版权英字的意思错误率很低，当语句或词语无法理解时，版权英字是重要的参考，可以由此推测原文的意思与内容
+## GitHub的使用
+我们使用GitHub管理字幕，在一个GitHub库中点击`Code - Open with GitHub Desktop`，下载GitHub Desktop并设定文件夹后，你将能在对应文件夹查看该GitHub库的文件
+
+![github1](https://github.com/yangtianLH/Nekomoe_Yangtian/assets/93217011/37cf4967-c911-4c91-b49c-c41e496c3918)
+
+你可以对其中的文件进行直接编辑，或复制出去编辑完成后再替换回来，进行编辑后可以在GitHub Desktop中查看并上传，每次上传前Fetch一下防止和远程文件冲突，在左侧会列出修改的文件并在右侧显示详情，左下角可以填入修改的简介，点击`Commit`后，在原来的Fetch位置点击`Push`上传，Push成功后你可以在GitHub库中看到Commit记录
+
+![github2](https://github.com/yangtianLH/Nekomoe_Yangtian/assets/93217011/41b2d2a0-482e-49a9-9c39-e7dba1d5ed6b)
 
 ## 待续
